@@ -178,7 +178,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 
 | File | What it covers |
 | --- | --- |
-| `playwright.config.ts` | Playwright Test config (projects, browsers, reporter) |
+| `playwright.config.ts` | Playwright Test config (projects, browsers, reporter, `headless: false` headed mode) |
 | `tests/example.spec.ts` | Default Playwright example tests (title, get-started link) |
 | `tests/sample.spec.ts` | First test: verify page title on QAKart |
 | `tests/codegen.spec.ts` | Test recorded with `playwright codegen` (login flow on QAKart) |
