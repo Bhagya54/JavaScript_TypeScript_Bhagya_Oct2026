@@ -32,6 +32,8 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_14_2D_Array` | 2D arrays/matrices, nested loops, row/diagonal sums, triangle and pyramid patterns |
 | `chapter_15_CallBack` | Callback functions, sync vs async callbacks, `setTimeout`, callback hell, callbacks with parameters and return values |
 | `chapter_16_Promises` | Promise creation, resolve/reject, `then/catch/finally`, escaping callback hell, `Promise.all` vs `allSettled`, interview questions |
+| `chapter_17_Async_Await` | `async`/`await`, `try/catch/finally`, flattening promise chains, parallel (`Promise.all`) vs sequential awaits, interview questions |
+| `chapter_18_Playwright_Basics` | Playwright Test setup, config, codegen, first spec files (title checks, login flow on QAKart) |
 
 ## Chapter 10 — Arrays
 
@@ -159,6 +161,30 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `157_Promise_All.js` | `Promise.all` health-check example |
 | `158_Promise_IQ.js` | Promise interview questions |
 | `Promise_all_allSettled.md` | Notes: `Promise.all` vs `Promise.allSettled` |
+
+## Chapter 17 — Async / Await
+
+| File | What it covers |
+| --- | --- |
+| `159_Async.js` | `async` function with `try/catch/finally` and a rejected promise |
+| `160_Async_P2.js` | `await` on a promise-returning function; link to Playwright's `page.goto()` |
+| `161_PyramidOfDomResolved.js` | Pyramid of Doom rewritten with `async/await` |
+| `162_Async_Ex.js` | `await` example with Playwright equivalent |
+| `163_Async_Await_Parallel.js` | Parallel service calls with `await Promise.all` |
+| `164_Async_Await_Sequential.js` | Sequential awaits with timing, compared to parallel |
+| `165_IQ.js` | Async/await interview questions |
+
+## Chapter 18 — Playwright Basics
+
+| File | What it covers |
+| --- | --- |
+| `playwright.config.ts` | Playwright Test config (projects, browsers, reporter) |
+| `tests/example.spec.ts` | Default Playwright example tests (title, get-started link) |
+| `tests/sample.spec.ts` | First test: verify page title on QAKart |
+| `tests/codegen.spec.ts` | Test recorded with `playwright codegen` (login flow on QAKart) |
+| `gmail.pdf`, `google.pdf` | PDF outputs generated from pages |
+
+Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 
 ## Notes
 
