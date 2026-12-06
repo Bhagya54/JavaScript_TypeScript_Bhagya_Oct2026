@@ -35,6 +35,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_17_Async_Await` | `async`/`await`, `try/catch/finally`, flattening promise chains, parallel (`Promise.all`) vs sequential awaits, interview questions |
 | `chapter_18_Playwright_Basics` | Playwright Test setup, config, codegen, first spec files (title checks, login flow on QAKart) |
 | `chapter_19_Export_Import` | ES module `export`/`import`, named vs default exports, renaming with `as`, name clashes, comparison notes |
+| `chapter_20_Class_Object` | Classes & objects, constructors (default/parameterized), real usage, interview questions, public vs private (`#`) fields, `static` members |
 
 ## Chapter 10 — Arrays
 
@@ -195,6 +196,17 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `167_utils.js`, `167_Export_Import_Utils.js` | Importing from multiple modules, renaming clashing names with `as` |
 | `168_DefaultLogger.js`, `168_Default_Export_Import.js` | Default export plus named export, imported together |
 | `DefaultVsNamedExport.md` | Notes: default vs named export, why they are needed, when to use which |
+
+## Chapter 20 — Class & Object
+
+| File | What it covers |
+| --- | --- |
+| `169_Class_Object.js` | Defining a class, creating objects, constructor call |
+| `170_ParameterizedConstructor.js` | Constructor with parameters (attributes + behaviour) |
+| `171_Real_Usage.js` | Real-world usage: test case class |
+| `172_IQ.js` | Interview-style example (Browser class) |
+| `173_Public_Private.js` | Public fields vs private `#` fields |
+| `174_Static.js`, `175_Static.js` | `static` properties/methods, accessed on the class |
 
 ## Notes
 
