@@ -34,6 +34,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_16_Promises` | Promise creation, resolve/reject, `then/catch/finally`, escaping callback hell, `Promise.all` vs `allSettled`, interview questions |
 | `chapter_17_Async_Await` | `async`/`await`, `try/catch/finally`, flattening promise chains, parallel (`Promise.all`) vs sequential awaits, interview questions |
 | `chapter_18_Playwright_Basics` | Playwright Test setup, config, codegen, first spec files (title checks, login flow on QAKart) |
+| `chapter_19_Export_Import` | ES module `export`/`import`, named vs default exports, renaming with `as`, name clashes, comparison notes |
 
 ## Chapter 10 — Arrays
 
@@ -185,6 +186,15 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `gmail.pdf`, `google.pdf` | PDF outputs generated from pages |
 
 Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
+
+## Chapter 19 — Export / Import
+
+| File | What it covers |
+| --- | --- |
+| `166_testutils.js`, `166_Export_Import.js` | Named export of a constant and function, imported in another file |
+| `167_utils.js`, `167_Export_Import_Utils.js` | Importing from multiple modules, renaming clashing names with `as` |
+| `168_DefaultLogger.js`, `168_Default_Export_Import.js` | Default export plus named export, imported together |
+| `DefaultVsNamedExport.md` | Notes: default vs named export, why they are needed, when to use which |
 
 ## Notes
 
