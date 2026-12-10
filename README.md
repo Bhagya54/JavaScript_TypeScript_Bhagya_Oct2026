@@ -36,6 +36,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_18_Playwright_Basics` | Playwright Test setup, config, codegen, first spec files (title checks, login flow on QAKart) |
 | `chapter_19_Export_Import` | ES module `export`/`import`, named vs default exports, renaming with `as`, name clashes, comparison notes |
 | `chapter_20_Class_Object` | Classes & objects, constructors (default/parameterized), real usage, interview questions, public vs private (`#`) fields, `static` members |
+| `chapter_21_Encapsulation` | Encapsulation with private `#` fields, getters/setters, guarded updates, class interview questions |
 
 ## Chapter 10 — Arrays
 
@@ -207,6 +208,20 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `172_IQ.js` | Interview-style example (Browser class) |
 | `173_Public_Private.js` | Public fields vs private `#` fields |
 | `174_Static.js`, `175_Static.js` | `static` properties/methods, accessed on the class |
+
+## Chapter 21 — Encapsulation
+
+| File | What it covers |
+| --- | --- |
+| `176_Encap.js` | Private `#balance` with `deposit` / `getBalance`; last line deliberately accesses `#balance` outside the class (`SyntaxError`) |
+| `177_RealExample.js` | Getters and setters for private fields (parent/child example) |
+| `178_Encap_Car.js` | Private `#engine` with getter and setter |
+| `179_Encap_Bank.js` | Guarded setter: only a cashier can change the balance |
+| `IQ/Ex1.js` | Interview question: constructor and instance method |
+| `IQ/Ex2.js` | Interview question: default constructor parameters |
+| `IQ/Ex3.js` | Interview question: separate instances, same method |
+| `IQ/Ex4.js` | Interview question: method chaining by returning `this` |
+| `IQ/Ex5.js` | Interview question: private token with masked output |
 
 ## Notes
 
