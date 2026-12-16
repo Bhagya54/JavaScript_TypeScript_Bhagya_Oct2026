@@ -37,6 +37,8 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_19_Export_Import` | ES module `export`/`import`, named vs default exports, renaming with `as`, name clashes, comparison notes |
 | `chapter_20_Class_Object` | Classes & objects, constructors (default/parameterized), real usage, interview questions, public vs private (`#`) fields, `static` members |
 | `chapter_21_Encapsulation` | Encapsulation with private `#` fields, getters/setters, guarded updates, class interview questions |
+| `chapter_22_Inheritance` | `extends`, `super()`, single, multi-level and hierarchical inheritance, why JS has no multiple inheritance |
+| `chapter_23_Polymorphism` | Method overriding, `super.method()`, runtime polymorphism, Page Object Model example |
 
 ## Chapter 10 — Arrays
 
@@ -222,6 +224,25 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `IQ/Ex3.js` | Interview question: separate instances, same method |
 | `IQ/Ex4.js` | Interview question: method chaining by returning `this` |
 | `IQ/Ex5.js` | Interview question: private token with masked output |
+
+## Chapter 22 — Inheritance
+
+| File | What it covers |
+| --- | --- |
+| `180_Single_Inheritance.js` | `LoginPage` inherits `open` / `close` from `BasePage` |
+| `181_Single_Inheritance.js` | Calling the parent constructor with `super()`, adding child fields and methods |
+| `182_Multiple_Inheritance.js` | Multiple inheritance is not supported: a class can extend only one class |
+| `183_Multi_Level_Inheritance.js` | Multi-level chain: `BasePage` > `AuthPage` > `AdminPage` |
+| `184_Hierarchial_Inheritance.js` | Hierarchical inheritance: two children of one parent |
+
+## Chapter 23 — Polymorphism
+
+| File | What it covers |
+| --- | --- |
+| `185_Method_Overriding.js` | Child class overrides the parent's `setup()` |
+| `186_IQ.js` | Interview question: extending parent behaviour with `super.setup()` / `super.teardown()` |
+| `187_IQ.js` | Interview question: same `execute()` call on unit, API and E2E test objects |
+| `188_Real_PageObjectModel.js` | Page Object Model: each page overrides `verify()` |
 
 ## Notes
 
