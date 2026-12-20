@@ -39,6 +39,8 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_21_Encapsulation` | Encapsulation with private `#` fields, getters/setters, guarded updates, class interview questions |
 | `chapter_22_Inheritance` | `extends`, `super()`, single, multi-level and hierarchical inheritance, why JS has no multiple inheritance |
 | `chapter_23_Polymorphism` | Method overriding, `super.method()`, runtime polymorphism, Page Object Model example |
+| `chapter_24_Typescript_Basics` | TypeScript intro, type annotations, primitives, `unknown`, `void`, `never`, typed arrays, interview questions |
+| `chapter_25_Typescript_Interfaces` | Interfaces, optional/`readonly` props, method and function interfaces, `extends`, `implements` on classes |
 
 ## Chapter 10 — Arrays
 
@@ -243,6 +245,33 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `186_IQ.js` | Interview question: extending parent behaviour with `super.setup()` / `super.teardown()` |
 | `187_IQ.js` | Interview question: same `execute()` call on unit, API and E2E test objects |
 | `188_Real_PageObjectModel.js` | Page Object Model: each page overrides `verify()` |
+
+## Chapter 24 — TypeScript Basics
+
+| File | What it covers |
+| --- | --- |
+| `189_Welcome.js` / `190_Welcome.ts` | First TypeScript file: typed variable and function, compared with JS |
+| `191_TS_Part1.ts` | Typed function parameter, `void` return |
+| `192_TS_Part2.ts` | Primitive types: string, number, boolean, null, undefined |
+| `193_TS_Part3.ts` | `unknown` with `typeof` narrowing, typed return values |
+| `194_TS_Part4.ts` | `never` return type for functions that throw |
+| `195_IQ.ts` | Interview question: typed helpers (`buildEndpoint`, `isSuccessCode`) |
+| `196_IQ.ts` | Interview question: typed array, filter failed status codes |
+
+## Chapter 25 — TypeScript Interfaces
+
+| File | What it covers |
+| --- | --- |
+| `197_Interfaces.ts` | Basic interface describing a test case |
+| `198_InterfaceWithOptionalProp.ts` | Optional properties with `?` |
+| `199_InterfaceWithReadOnlyProp.ts` | `readonly` property on an API response |
+| `200_InterfaceWithReadOnlyProp.ts` | `readonly` coordinates on a `Point` |
+| `201_InterfacesWithMethods.ts` | Interface with method signatures |
+| `202_Hooks.ts` | Function-type interface for before/after hooks |
+| `203_BugReport.ts` | Interface with a string array property |
+| `204_TestConfig.ts` | Config interface with optional timeout/retries |
+| `205_RealExample.ts` | Interface inheritance with `extends` (page objects) |
+| `206_Class_Interface.ts` | Class implementing an interface with `implements` |
 
 ## Notes
 
