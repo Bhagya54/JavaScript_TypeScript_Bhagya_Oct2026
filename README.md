@@ -41,6 +41,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_23_Polymorphism` | Method overriding, `super.method()`, runtime polymorphism, Page Object Model example |
 | `chapter_24_Typescript_Basics` | TypeScript intro, type annotations, primitives, `unknown`, `void`, `never`, typed arrays, interview questions |
 | `chapter_25_Typescript_Interfaces` | Interfaces, optional/`readonly` props, method and function interfaces, `extends`, `implements` on classes |
+| `chapter_26_Typescript_Enum` | String/numeric enums, enum declaration merging, enums as function params, `switch` on enums |
 
 ## Chapter 10 — Arrays
 
@@ -272,6 +273,15 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `204_TestConfig.ts` | Config interface with optional timeout/retries |
 | `205_RealExample.ts` | Interface inheritance with `extends` (page objects) |
 | `206_Class_Interface.ts` | Class implementing an interface with `implements` |
+
+## Chapter 26 — TypeScript Enums
+
+| File | What it covers |
+| --- | --- |
+| `207_Enum.ts` | String enum for test status |
+| `208_Enum.ts` | Numeric enum (auto-indexed) and string enums for severity/environment |
+| `209_Enum_Functions.ts` | Enum as function parameter type (HTTP methods) |
+| `210_Enum.ts` | `switch` over an enum to launch browsers |
 
 ## Notes
 
