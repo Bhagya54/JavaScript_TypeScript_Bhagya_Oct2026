@@ -42,6 +42,9 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_24_Typescript_Basics` | TypeScript intro, type annotations, primitives, `unknown`, `void`, `never`, typed arrays, interview questions |
 | `chapter_25_Typescript_Interfaces` | Interfaces, optional/`readonly` props, method and function interfaces, `extends`, `implements` on classes |
 | `chapter_26_Typescript_Enum` | String/numeric enums, enum declaration merging, enums as function params, `switch` on enums |
+| `chapter_27_Typescript_Generics` | Generic functions, generic classes, generic interfaces, typed API response wrappers |
+| `chapter_28_Private_Public_Protected` | `public` / `private` / `protected` modifiers, `readonly` class fields, abstract classes, Page Object Model |
+| `chapter_29_TypeAssertion_Override` | Type assertion and override (in progress) |
 
 ## Chapter 10 — Arrays
 
@@ -282,6 +285,25 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `208_Enum.ts` | Numeric enum (auto-indexed) and string enums for severity/environment |
 | `209_Enum_Functions.ts` | Enum as function parameter type (HTTP methods) |
 | `210_Enum.ts` | `switch` over an enum to launch browsers |
+
+## Chapter 27 — TypeScript Generics
+
+| File | What it covers |
+| --- | --- |
+| `211_Generic_Fn.ts` | Why generics: a type variable `<T>` on a function |
+| `212_Generic_Fn.ts` | Generic array function returning the first element, `!` non-null assertion |
+| `213_Generic_Class.ts` | Generic class `TestDataStorage<T>` for status codes and test names |
+| `214_Generic_Fn_API.ts` | Generic API response wrapper with an inline return type |
+| `215_Generic_Interface.ts` | Generic interface `APIResponse<T>` |
+
+## Chapter 28 — Public / Private / Protected
+
+| File | What it covers |
+| --- | --- |
+| `216_Public_Private_Protected.ts` | Access modifiers on an API client and its subclass |
+| `217_PageObjectModel.ts` | `protected` members in a Page Object Model base class |
+| `218_Readonly.ts` | `readonly` class fields on a Playwright-style config |
+| `219_Abstract_Class.ts` | Abstract class and methods; passing constructor arguments to the base |
 
 ## Notes
 
