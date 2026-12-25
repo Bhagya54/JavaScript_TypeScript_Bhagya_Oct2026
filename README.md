@@ -44,7 +44,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_26_Typescript_Enum` | String/numeric enums, enum declaration merging, enums as function params, `switch` on enums |
 | `chapter_27_Typescript_Generics` | Generic functions, generic classes, generic interfaces, typed API response wrappers |
 | `chapter_28_Private_Public_Protected` | `public` / `private` / `protected` modifiers, `readonly` class fields, abstract classes, Page Object Model |
-| `chapter_29_TypeAssertion_Override` | Type assertion and override (in progress) |
+| `chapter_29_TypeAssertion_Override` | Type assertions, `override`, union types, tuples, type aliases, utility types, `!` and `as const` |
 
 ## Chapter 10 — Arrays
 
@@ -304,6 +304,21 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `217_PageObjectModel.ts` | `protected` members in a Page Object Model base class |
 | `218_Readonly.ts` | `readonly` class fields on a Playwright-style config |
 | `219_Abstract_Class.ts` | Abstract class and methods; passing constructor arguments to the base |
+
+## Chapter 29 — Type Assertion, Override and More Types
+
+| File | What it covers |
+| --- | --- |
+| `220_TypeAssertion.ts` | Asserting an `unknown` API response to an interface with `as` |
+| `221_TypeAssertion.ts` | Type assertion on a UI element object |
+| `222_Override.ts` | `override` keyword on `setUp` / `tearDown` in test classes |
+| `223_IQ.ts` | Interview question: `override` with `super.home()` |
+| `224_Union_Type.ts` | Union type `string \| number` |
+| `225_Tuple.ts` | Union-typed array vs tuple |
+| `226_Type_Aliases.ts` | `type` aliases for literal unions, objects, functions and tuples |
+| `227_Utility_Type.ts` | `Partial`, `Pick`, `Omit`, `Readonly`, `Required`, `Record` |
+| `228_Non_Null_Assertion.ts` | Definite assignment assertion (`name!`) on a class field |
+| `229_As_Const.ts` | `as const` for read-only objects and arrays |
 
 ## Notes
 
