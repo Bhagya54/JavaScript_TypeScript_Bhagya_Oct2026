@@ -33,18 +33,18 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_15_CallBack` | Callback functions, sync vs async callbacks, `setTimeout`, callback hell, callbacks with parameters and return values |
 | `chapter_16_Promises` | Promise creation, resolve/reject, `then/catch/finally`, escaping callback hell, `Promise.all` vs `allSettled`, interview questions |
 | `chapter_17_Async_Await` | `async`/`await`, `try/catch/finally`, flattening promise chains, parallel (`Promise.all`) vs sequential awaits, interview questions |
+| `chapter_18_Export_Import` | ES module `export`/`import`, named vs default exports, renaming with `as`, name clashes, comparison notes |
 | `chapter_18_Playwright_Basics` | Playwright Test setup, config, codegen, first spec files (title checks, login flow on QAKart) |
-| `chapter_19_Export_Import` | ES module `export`/`import`, named vs default exports, renaming with `as`, name clashes, comparison notes |
-| `chapter_20_Class_Object` | Classes & objects, constructors (default/parameterized), real usage, interview questions, public vs private (`#`) fields, `static` members |
-| `chapter_21_Encapsulation` | Encapsulation with private `#` fields, getters/setters, guarded updates, class interview questions |
-| `chapter_22_Inheritance` | `extends`, `super()`, single, multi-level and hierarchical inheritance, why JS has no multiple inheritance |
-| `chapter_23_Polymorphism` | Method overriding, `super.method()`, runtime polymorphism, Page Object Model example |
-| `chapter_24_Typescript_Basics` | TypeScript intro, type annotations, primitives, `unknown`, `void`, `never`, typed arrays, interview questions |
-| `chapter_25_Typescript_Interfaces` | Interfaces, optional/`readonly` props, method and function interfaces, `extends`, `implements` on classes |
-| `chapter_26_Typescript_Enum` | String/numeric enums, enum declaration merging, enums as function params, `switch` on enums |
-| `chapter_27_Typescript_Generics` | Generic functions, generic classes, generic interfaces, typed API response wrappers |
-| `chapter_28_Private_Public_Protected` | `public` / `private` / `protected` modifiers, `readonly` class fields, abstract classes, Page Object Model |
-| `chapter_29_TypeAssertion_Override` | Type assertions, `override`, union types, tuples, type aliases, utility types, `!` and `as const` |
+| `chapter_19_Class_Object` | Classes & objects, constructors (default/parameterized), real usage, interview questions, public vs private (`#`) fields, `static` members |
+| `chapter_20_Encapsulation` | Encapsulation with private `#` fields, getters/setters, guarded updates, class interview questions |
+| `chapter_21_Inheritance` | `extends`, `super()`, single, multi-level and hierarchical inheritance, why JS has no multiple inheritance |
+| `chapter_22_Polymorphism` | Method overriding, `super.method()`, runtime polymorphism, Page Object Model example |
+| `chapter_23_Typescript_Basics` | TypeScript intro, type annotations, primitives, `unknown`, `void`, `never`, typed arrays, interview questions |
+| `chapter_24_Typescript_Interfaces` | Interfaces, optional/`readonly` props, method and function interfaces, `extends`, `implements` on classes |
+| `chapter_25_Typescript_Enum` | String/numeric enums, enum declaration merging, enums as function params, `switch` on enums |
+| `chapter_26_Typescript_Generics` | Generic functions, generic classes, generic interfaces, typed API response wrappers |
+| `chapter_27_Private_Public_Protected` | `public` / `private` / `protected` modifiers, `readonly` class fields, abstract classes, Page Object Model |
+| `chapter_28_TypeAssertion_Override` | Type assertions, `override`, union types, tuples, type aliases, utility types, `!` and `as const` |
 
 ## Chapter 10 — Arrays
 
@@ -185,19 +185,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `164_Async_Await_Sequential.js` | Sequential awaits with timing, compared to parallel |
 | `165_IQ.js` | Async/await interview questions |
 
-## Chapter 18 — Playwright Basics
-
-| File | What it covers |
-| --- | --- |
-| `playwright.config.ts` | Playwright Test config (projects, browsers, reporter, `headless: false` headed mode) |
-| `tests/example.spec.ts` | Default Playwright example tests (title, get-started link) |
-| `tests/sample.spec.ts` | First test: verify page title on QAKart |
-| `tests/codegen.spec.ts` | Test recorded with `playwright codegen` (login flow on QAKart) |
-| `gmail.pdf`, `google.pdf` | PDF outputs generated from pages |
-
-Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
-
-## Chapter 19 — Export / Import
+## Chapter 18 — Export / Import
 
 | File | What it covers |
 | --- | --- |
@@ -206,7 +194,20 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `168_DefaultLogger.js`, `168_Default_Export_Import.js` | Default export plus named export, imported together |
 | `DefaultVsNamedExport.md` | Notes: default vs named export, why they are needed, when to use which |
 
-## Chapter 20 — Class & Object
+## Chapter 18 — Playwright Basics
+
+| File | What it covers |
+| --- | --- |
+| `playwright.config.ts` | Playwright Test config (Chrome, Edge, Firefox and WebKit projects, reporter, `headless: false` headed mode) |
+| `tsconfig.json` | TypeScript config for the Playwright project |
+| `tests/example.spec.ts` | Default Playwright example tests (title, get-started link) |
+| `tests/sample.spec.ts` | First test: verify page title on QAKart |
+| `tests/codegen.spec.ts` | Test recorded with `playwright codegen` (login flow on QAKart) |
+| `gmail.pdf`, `google.pdf` | PDF outputs generated from pages |
+
+Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
+
+## Chapter 19 — Class & Object
 
 | File | What it covers |
 | --- | --- |
@@ -217,7 +218,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `173_Public_Private.js` | Public fields vs private `#` fields |
 | `174_Static.js`, `175_Static.js` | `static` properties/methods, accessed on the class |
 
-## Chapter 21 — Encapsulation
+## Chapter 20 — Encapsulation
 
 | File | What it covers |
 | --- | --- |
@@ -231,7 +232,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `IQ/Ex4.js` | Interview question: method chaining by returning `this` |
 | `IQ/Ex5.js` | Interview question: private token with masked output |
 
-## Chapter 22 — Inheritance
+## Chapter 21 — Inheritance
 
 | File | What it covers |
 | --- | --- |
@@ -241,7 +242,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `183_Multi_Level_Inheritance.js` | Multi-level chain: `BasePage` > `AuthPage` > `AdminPage` |
 | `184_Hierarchial_Inheritance.js` | Hierarchical inheritance: two children of one parent |
 
-## Chapter 23 — Polymorphism
+## Chapter 22 — Polymorphism
 
 | File | What it covers |
 | --- | --- |
@@ -250,7 +251,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `187_IQ.js` | Interview question: same `execute()` call on unit, API and E2E test objects |
 | `188_Real_PageObjectModel.js` | Page Object Model: each page overrides `verify()` |
 
-## Chapter 24 — TypeScript Basics
+## Chapter 23 — TypeScript Basics
 
 | File | What it covers |
 | --- | --- |
@@ -262,7 +263,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `195_IQ.ts` | Interview question: typed helpers (`buildEndpoint`, `isSuccessCode`) |
 | `196_IQ.ts` | Interview question: typed array, filter failed status codes |
 
-## Chapter 25 — TypeScript Interfaces
+## Chapter 24 — TypeScript Interfaces
 
 | File | What it covers |
 | --- | --- |
@@ -277,7 +278,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `205_RealExample.ts` | Interface inheritance with `extends` (page objects) |
 | `206_Class_Interface.ts` | Class implementing an interface with `implements` |
 
-## Chapter 26 — TypeScript Enums
+## Chapter 25 — TypeScript Enums
 
 | File | What it covers |
 | --- | --- |
@@ -286,7 +287,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `209_Enum_Functions.ts` | Enum as function parameter type (HTTP methods) |
 | `210_Enum.ts` | `switch` over an enum to launch browsers |
 
-## Chapter 27 — TypeScript Generics
+## Chapter 26 — TypeScript Generics
 
 | File | What it covers |
 | --- | --- |
@@ -296,7 +297,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `214_Generic_Fn_API.ts` | Generic API response wrapper with an inline return type |
 | `215_Generic_Interface.ts` | Generic interface `APIResponse<T>` |
 
-## Chapter 28 — Public / Private / Protected
+## Chapter 27 — Public / Private / Protected
 
 | File | What it covers |
 | --- | --- |
@@ -305,7 +306,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `218_Readonly.ts` | `readonly` class fields on a Playwright-style config |
 | `219_Abstract_Class.ts` | Abstract class and methods; passing constructor arguments to the base |
 
-## Chapter 29 — Type Assertion, Override and More Types
+## Chapter 28 — Type Assertion, Override and More Types
 
 | File | What it covers |
 | --- | --- |
