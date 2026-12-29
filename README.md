@@ -330,7 +330,7 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `tsconfig.json` | TypeScript config for the Playwright project |
 | `tests/example.spec.ts` | Default Playwright example tests (title, get-started link) |
 | `tests/example1.spec.ts` | Verify the page title on QAKart |
-| `.github/workflows/playwright.yml` | Generated GitHub Actions workflow (GitHub only runs workflows from the repository root) |
+| `../.github/workflows/playwright.yml` | GitHub Actions workflow at the repository root: runs these tests on pushes and pull requests to `main` |
 
 Run: `cd chapter_29_Playwright && npm install && npx playwright install && npx playwright test --headed`
 
