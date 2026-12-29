@@ -45,6 +45,7 @@ node chapter_10_Arrays/91_Checking_Array.js
 | `chapter_26_Typescript_Generics` | Generic functions, generic classes, generic interfaces, typed API response wrappers |
 | `chapter_27_Private_Public_Protected` | `public` / `private` / `protected` modifiers, `readonly` class fields, abstract classes, Page Object Model |
 | `chapter_28_TypeAssertion_Override` | Type assertions, `override`, union types, tuples, type aliases, utility types, `!` and `as const` |
+| `chapter_29_Playwright` | TypeScript Playwright Test project: multi-browser config, title checks, GitHub Actions workflow |
 
 ## Chapter 10 — Arrays
 
@@ -320,6 +321,18 @@ Run: `cd chapter_18_Playwright_Basics && npm install && npx playwright test`
 | `227_Utility_Type.ts` | `Partial`, `Pick`, `Omit`, `Readonly`, `Required`, `Record` |
 | `228_Non_Null_Assertion.ts` | Definite assignment assertion (`name!`) on a class field |
 | `229_As_Const.ts` | `as const` for read-only objects and arrays |
+
+## Chapter 29 — Playwright
+
+| File | What it covers |
+| --- | --- |
+| `playwright.config.ts` | Playwright Test config (Chromium, Firefox and WebKit projects, HTML reporter, trace on first retry) |
+| `tsconfig.json` | TypeScript config for the Playwright project |
+| `tests/example.spec.ts` | Default Playwright example tests (title, get-started link) |
+| `tests/example1.spec.ts` | Verify the page title on QAKart |
+| `.github/workflows/playwright.yml` | Generated GitHub Actions workflow (GitHub only runs workflows from the repository root) |
+
+Run: `cd chapter_29_Playwright && npm install && npx playwright install && npx playwright test --headed`
 
 ## Notes
 
